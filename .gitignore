@@ -1,0 +1,15 @@
+# Private: research material, vendor software, third-party references, studio-mcp leftovers
+research/
+archive/
+CLAUDE_HANDOFF.md
+
+# Build output
+/.build/
+/dist/
+*.xcodeproj/xcuserdata/
+.swiftpm/
+
+# OS and sync clutter
+.DS_Store
+*_CaseConflict*
+*_conflict*
